@@ -11,11 +11,11 @@ Cette partie part du principe que la plateforme Android a été ajoutée à votr
 
 # Screenshoot de l'application
 
-![android_launchscreen](https://github.com/FlorianLdt/NiceTreasureHunt/blob/wiki_attachments/wiki_attachments/wikiPictures/android_launchscreen.png?raw=true)
+![android_launchscreen](https://github.com/Makeuu/NiceTreasureHunt/blob/wiki_attachments/wiki_attachments/wikiPictures/android_launchscreen.png?raw=true)
 
-![android_Start](https://github.com/FlorianLdt/NiceTreasureHunt/blob/wiki_attachments/wiki_attachments/wikiPictures/android_start.jpg?raw=true)
+![android_Start](https://github.com/Makeuu/NiceTreasureHunt/blob/wiki_attachments/wiki_attachments/wikiPictures/android_start.jpg?raw=true)
 
-![android_Map](https://github.com/FlorianLdt/NiceTreasureHunt/blob/wiki_attachments/wiki_attachments/wikiPictures/android_map.jpg?raw=true)
+![android_Map](https://github.com/Makeuu/NiceTreasureHunt/blob/wiki_attachments/wiki_attachments/wikiPictures/android_map.jpg?raw=true)
 
 # Informations supplémentaires
 
