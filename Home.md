@@ -1,8 +1,8 @@
 # Page Wiki du projet NiceTreasureHunt
 
-Ce projet a vu le jour dans le cadre de la Convention signée entre les deux Universités de Nice et d'Évry et a donc été réalisé conjointement entre les étudiants de la MIAGE de ces deux universités.
+Ce projet a vu le jour dans le cadre de la Convention signée entre les deux Universités de Nice et d'Évry et a été réalisé par les étudiants de la MIAGE d'Evry.
 
-Lien du Wiki : [https://github.com/FlorianLdt/NiceTreasureHunt/wiki](https://github.com/FlorianLdt/NiceTreasureHunt/wiki)
+Lien du Wiki : [https://github.com/Makeuu/NiceTreasureHunt/wiki](https://github.com/Makeuu/NiceTreasureHunt/wiki)
 
 ## Description du besoin
 
@@ -22,38 +22,22 @@ Concevoir les applications clientes pour smartphones et l'application de supervi
 * Application cliente hybride
 * Application développée en technos Web puis compilé sur du Natif par Adobe Cordoba ou Xamarin
 * Géolocalisation HTML5
-* Visioconférence par WebRTC avec les maîtres du jeu
 
 ### Partie B : Développement du serveur
 
-* Serveur développé en Node.js et MongoDB
-* Échange en temps réel (chat, visio conférence) avec les différentes équipes
+* Serveur développé en Meteor et MongoDB
+* Échange en temps réel (chat) avec les différentes équipes
 * WebRTC pour l'audio et la vidéo via une solution tierce
 * Cartographie OpenStreetMap
 
 ## Étudiants participant au projet
 
-### Équipe de l'université de Nice
-
-![Trombinoscope de l'équipe de Nice](https://github.com/FlorianLdt/NiceTreasureHunt/blob/wiki_attachments/wiki_attachments/memberPhotos/TeamNice.jpg?raw=true)
-
-**Avec de gauche à droite :**
-
-* BAUER Quentin (quentin68)
-* BELLAICHE Julian (julianbellaiche)
-* KADRI Hajar (hkadri)
-* OUTAMHA Salwa (SalwaO)
-* RABADAN Andy (arabadan)
-
-
 ### Équipe de l'université d'Évry
 
-![Trombinoscope de l'équipe d'Évry](https://github.com/FlorianLdt/NiceTreasureHunt/blob/wiki_attachments/wiki_attachments/memberPhotos/TeamEvry.jpg?raw=true)
+![Trombinoscope de l'équipe d'Évry](https://github.com/Makeuu/NiceTreasureHunt/blob/wiki_attachments/wiki_attachments/memberPhotos/TeamEvry.jpg?raw=true)
 
 **Avec de gauche à droite :**
 
 * CHEVRIER Jérémy (Magmort)
-* HYSEN Arsim (HysenArsene)
-* KOKOT Alexandre (Mortash)
-* LUDOT Florian (FlorianLdt)
+* KOKOT Alexandre (Mortash & Hachimort)
 * MERCIER Matthieu (Makeuu)
